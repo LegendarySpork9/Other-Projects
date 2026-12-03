@@ -44,6 +44,16 @@ Generates Word documents with NASA Astronomy Picture of the Day and Mars rover i
 | **Language** | C# |
 | **Status** | Complete |
 
+### Octopus Energy Usage Cost
+
+Collates Octopus Energy CSV exports and calculates energy costs at a user-specified tariff rate.
+
+| | |
+|---|---|
+| **Type** | Console App (.NET 10.0) |
+| **Language** | C# |
+| **Status** | Complete |
+
 ### URL Cleaner
 
 Strips tracking parameters and cleans URLs.
@@ -108,4 +118,4 @@ Setup, configuration, and usage documentation is available on the [LegendarySpor
 
 ---
 
-Copyright © 2024 Toby Hunter, All rights reserved.
+Copyright © 2026 Toby Hunter, All rights reserved.
