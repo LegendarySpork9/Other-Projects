@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>OctopusEnergyUsageCost</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>Content\Logo.ico</ApplicationIcon>
+    <Title>Octopus Energy Usage Cost</Title>
+    <Authors>Toby Hunter</Authors>
+    <Product>Octopus Energy Usage Cost</Product>
+    <Description>A cross-platform console application that collates Octopus Energy CSV usage data and calculates energy costs based on user-specified tariff rates.</Description>
+    <Copyright>Copyright © 2026</Copyright>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <PackageIcon>Logo.ico</PackageIcon>
+    <RepositoryUrl>https://github.com/LegendarySpork9/Other-Projects/tree/main/Octopus%20Energy%20Usage%20Cost</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Content\Logo.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Content\Logo.ico">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CsvHelper" Version="33.0.1" />
+  </ItemGroup>
+
+</Project>
